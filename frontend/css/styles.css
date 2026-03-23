@@ -1,0 +1,318 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Nunito', sans-serif;
+}
+
+body {
+    /* Soft pastel pink/gray background */
+    background-color: #eee1e3; 
+    color: #705b63;
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.app-wrapper {
+    display: flex;
+    width: 95%; /* Use more of the screen width */
+    max-width: 1400px; /* Maximum limit for very large monitors */
+    background-color: #f4e8ea; 
+    border-radius: 40px;
+    min-height: 90vh;
+}
+
+
+/* --- SIDEBAR --- */
+.sidebar {
+    width: 260px;
+    background-color: transparent;
+    padding: 40px 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-header {
+    padding: 0 20px 30px 20px;
+    text-align: center;
+}
+
+.sidebar-header h2 {
+    color: #53444c;
+    font-size: 20px;
+    margin: 0;
+}
+
+.sidebar-nav {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sidebar-nav a {
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    color: #8b7380;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    /* This creates the pill shape on the right side for menu items */
+    border-radius: 0 25px 25px 0; 
+    margin-right: 20px; 
+}
+
+.sidebar-nav a:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+.sidebar-nav a.active {
+    background-color: #fdfafb;
+    color: #5c4a52;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+}
+
+.sidebar-nav a .icon {
+    margin-right: 15px;
+    font-size: 20px;
+    opacity: 0.8;
+}
+
+/* --- MAIN CONTENT --- */
+
+.main-content {
+    flex: 1; /* This tells the content to take all remaining space */
+    background-color: #fdfafb;
+    border-radius: 40px; 
+    margin: 15px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #764c62;
+    font-size: 29px;
+}
+
+h2 {
+    margin-bottom: 25px;
+    color: #725765;
+    font-size: 22px;
+}
+
+/* --- FORMS --- */
+.form-container {
+    background: transparent;
+    padding: 0;
+    box-shadow: none;
+    margin-bottom: 50px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+    color: #8b7380;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 14px 18px;
+    border: 1px solid #eadddf;
+    border-radius: 12px;
+    font-size: 15px;
+    background-color: #fdfafb;
+    color: #705b63;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #b999b6;
+}
+
+.form-group select[multiple] {
+    height: 180px;
+    padding: 10px;
+}
+
+.form-group select option {
+    padding: 10px 15px;
+    margin-bottom: 4px;
+    border-radius: 8px;
+    color: #8b7380;
+}
+
+.form-group label::after {
+    content: "*";
+    color: #e0a4a4; /* Matching your soft red/pink theme */
+    margin-left: 4px;
+    font-weight: bold;
+}
+
+.form-group select option:checked {
+    background-color: #eadddf;
+    color: #5c4a52;
+    font-weight: bold;
+}
+
+.required-label::after {
+    content: "*";
+    color: #e0a4a4;
+    margin-left: 4px;
+}
+
+/* --- BUTTONS --- */
+.form-actions {
+    display: flex;
+    justify-content: flex-end; /* Aligns button to the right like the photo */
+    gap: 15px;
+    margin-top: 30px;
+}
+
+button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px; /* Pill shape */
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+#submit-btn {
+    background-color: #ae8baf; /* Soft purple */
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(174, 139, 175, 0.3);
+}
+
+#submit-btn:hover {
+    background-color: #9c7b9d;
+}
+
+#cancel-btn {
+    background-color: #eadddf;
+    color: #8b7380;
+}
+
+#cancel-btn:hover {
+    background-color: #d6c8ca;
+}
+
+/* --- TABLES --- */
+/* Change the container to be wider */
+.container {
+    width: 100%;
+    max-width: 1200px; /* Increased to allow the table to stretch */
+    margin: 0 auto;
+}
+
+
+
+/* Ensure the table container uses 100% of the available width */
+.table-container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 25px;
+    border: 1px solid #f0e6e7;
+    margin-top: 20px;
+    width: 100%; /* Forces it to span the full width of the container */
+    overflow-x: auto; /* Adds a scrollbar if the screen gets too small */
+}
+
+/* Make the table headers look more like your photo */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px; /* Prevents the columns from squishing too much */
+}
+
+th {
+    text-align: left;
+    color: #8b7380;
+    padding: 15px 10px;
+    border-bottom: 2px solid #f4e8ea;
+    font-size: 14px;
+    text-transform: capitalize; /* Matches the clean look in the photo */
+}
+
+td {
+    padding: 20px 10px;
+    border-bottom: 1px solid #fbf7f8;
+    color: #705b63;
+    font-size: 14px;
+}
+
+
+tr:hover td {
+    background-color: #fdfafb;
+}
+
+/* Action Buttons inside Table */
+.btn-edit {
+    background-color: #d1b8c8;
+    color: #fff;
+    margin-right: 5px;
+}
+
+
+/* Stack buttons vertically in the "Actions" column */
+td:last-child {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* Align to the right side of the cell */
+    gap: 5px;
+}
+
+.btn-edit, .btn-delete {
+    width: 80px; /* Fixed width for uniform pill shapes */
+    text-align: center;
+    padding: 5px 0;
+    border-radius: 15px;
+    font-size: 12px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-edit:hover { background-color: #bf9eb2; }
+
+.btn-delete {
+    background-color: #e0a4a4;
+    color: #fff;
+}
+
+.btn-delete:hover { background-color: #d18b8b; }
+
+.hidden {
+    display: none !important;
+}
+
+#no-students, #no-faculty, #no-courses {
+    text-align: center;
+    color: #b09ba4;
+    padding: 30px;
+    font-style: italic;
+}
